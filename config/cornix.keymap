@@ -73,6 +73,15 @@
         };
     };
 
+    macros {
+        new_macro: new_macro {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&none>;
+            label = "NEW_MACRO";
+        };
+    };
+
     keymap {
         compatible = "zmk,keymap";
 
@@ -86,7 +95,7 @@
             >;
 
             sensor-bindings =
-                <&inc_dec_kp (LC(TAB)) LC(LS(TAB))>,
+                <&inc_dec_kp DOWN UP>,
                 <&inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
 
