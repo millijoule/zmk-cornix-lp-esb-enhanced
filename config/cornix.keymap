@@ -19,7 +19,7 @@
             #binding-cells = <2>;
             bindings = <&mo>, <&kp>;
 
-            flavor = "balanced";
+            flavor = "tap-preferred";
             tapping-term-ms = <150>;
         };
 
@@ -29,7 +29,7 @@
 
             #binding-cells = <2>;
             tapping-term-ms = <150>;
-            flavor = "balanced";
+            flavor = "hold-preferred";
         };
 
         Rsft_td: Rsft_td {
@@ -46,7 +46,7 @@
             #binding-cells = <0>;
             bindings = <&kp LALT>, <&mo 2>;
 
-            tapping-term-ms = <200>;
+            tapping-term-ms = <150>;
         };
 
         Lgui_td: Lgui_td {
@@ -55,7 +55,7 @@
             #binding-cells = <0>;
             bindings = <&lt 1 ESC>, <&kp LEFT_WIN>;
 
-            tapping-term-ms = <200>;
+            tapping-term-ms = <150>;
         };
     };
 
