@@ -71,6 +71,13 @@
             timeout-ms = <200>;
             layers = <2>;
         };
+
+        ThumbIsolation {
+            bindings = <&none>;
+            key-positions = <43 44>;
+            timeout-ms = <200>;
+            layers = <1>;
+        };
     };
 
     keymap {
